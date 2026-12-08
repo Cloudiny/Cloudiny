@@ -1,0 +1,37 @@
+<p align="center">
+  <a href="https://cloudiny.github.io">
+    <img src="https://cloudiny.github.io/assets/og-banner.png" alt="Cloudiny — Native PS5 Static Recompilation Hub" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cloudiny.github.io">
+    <img src="https://img.shields.io/badge/PS5_Recomp_Hub-cloudiny.github.io-1a75ff?style=for-the-badge&logo=playstation&logoColor=white" alt="PS5 Recomp Hub" />
+  </a>
+  <a href="https://www.youtube.com/@Cloudiny-recomps">
+    <img src="https://img.shields.io/badge/YouTube-@Cloudiny--recomps-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
+  </a>
+  <a href="https://github.com/Cloudiny?tab=repositories">
+    <img src="https://img.shields.io/github/followers/Cloudiny?style=for-the-badge&color=f5c542&labelColor=0b162d" alt="GitHub Followers" />
+  </a>
+</p>
+
+## Native PlayStation 5 Static Recompilations
+
+Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports and one-click Desktop Builders (**Linux AppImage & Windows x64**) engineered for real PlayStation 5 hardware (**Mesa RADV Vulkan 1.4**, offline SPIR-V shader caches, native Control Decks, DualSense prompts, and all-in-one **ShadowMountPlus `.ffpkg`** packaging).
+
+> 🌐 **Interactive Catalog (EN / ES) + Live Status:** **[cloudiny.github.io](https://cloudiny.github.io)**
+
+| Title ID | Game | Target Output | Repository & Builder | PS5 Gameplay |
+| :--- | :--- | :--- | :--- | :--- |
+| `PPSA99205` | **Bayonetta 2** | `1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/bayo2-ps5-recomp) · [Releases](https://github.com/Cloudiny/bayo2-ps5-recomp/releases) | — |
+| `PPSA99204` | **Bayonetta 3** | `1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/bayo3-ps5-recomp) · [Releases](https://github.com/Cloudiny/bayo3-ps5-recomp/releases) | [▶ Watch 4K 60](https://www.youtube.com/watch?v=2v9uaqsC6i0) |
+| `PPSA99203` | **The Legend of Zelda: Echoes of Wisdom** | `1080p / 1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/eow-ps5-recomp) · [Releases](https://github.com/Cloudiny/eow-ps5-recomp/releases) | [▶ Watch 1440p 60](https://www.youtube.com/watch?v=ay6SPlEQ4wQ) |
+| `PPSA99202` | **Hyrule Warriors: Age of Imprisonment** | `1080p / 1440p` · `60 FPS` | [Repo](https://github.com/Cloudiny/hwai-ps5-recomp) · [Releases](https://github.com/Cloudiny/hwai-ps5-recomp/releases) | [▶ Watch PS5](https://www.youtube.com/watch?v=C5QcrYLld-0) |
+| `PPSA99201` | **Orbitals** *(UE5 Co-op)* | `1080p / 1440p` · `30 / 60 FG2X` | [Repo](https://github.com/Cloudiny/orb-ps5-recomp) · [Releases](https://github.com/Cloudiny/orb-ps5-recomp/releases) | [▶ Watch 1440p 60](https://www.youtube.com/watch?v=RBgW-O_yPw0) |
+| `PPSA99200` | **Donkey Kong Bananza** | `1080p / 1440p` · `55–60 + FG2X` | [Repo](https://github.com/Cloudiny/dkb-ps5-recomp) · [Releases](https://github.com/Cloudiny/dkb-ps5-recomp/releases) | — |
+| `PPSA99199` | **The Legend of Zelda: Tears of the Kingdom** | `1440p` · `120Hz (FSR 3.1.5)` | [Repo](https://github.com/Cloudiny/totk-ps5-recomp) · [Releases](https://github.com/Cloudiny/totk-ps5-recomp/releases) | — |
+
+### Legal & Preservation Notice
+
+No copyrighted game binaries (`eboot.bin` built from game code), ROMs, RomFS assets, decryption keys, or proprietary firmware are hosted or distributed in any Cloudiny repository or Builder release. Every project provides open-source tooling so you can compile and package your own legally owned game dump locally.
