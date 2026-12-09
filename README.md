@@ -24,6 +24,7 @@ Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports and one-
 
 | Title ID | Game | Target Output | Repository & Builder | PS5 Gameplay |
 | :--- | :--- | :--- | :--- | :--- |
+| `PPSA99206` | **Fire Emblem: Fortune's Weave** *(WIP)* | `1440p → 4K FSR1` · `40–60 FPS` | *Release Soon (Private WIP)* | [▶ Watch 15m PS5](https://youtu.be/cJYg5x87V6c) |
 | `PPSA99205` | **Bayonetta 2** | `1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/bayo2-ps5-recomp) · [Releases](https://github.com/Cloudiny/bayo2-ps5-recomp/releases) | — |
 | `PPSA99204` | **Bayonetta 3** | `1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/bayo3-ps5-recomp) · [Releases](https://github.com/Cloudiny/bayo3-ps5-recomp/releases) | [▶ Watch 4K 60](https://www.youtube.com/watch?v=2v9uaqsC6i0) |
 | `PPSA99203` | **The Legend of Zelda: Echoes of Wisdom** | `1080p / 1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/eow-ps5-recomp) · [Releases](https://github.com/Cloudiny/eow-ps5-recomp/releases) | [▶ Watch 1440p 60](https://www.youtube.com/watch?v=ay6SPlEQ4wQ) |
