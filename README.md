@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cloudiny.github.io">
-    <img src="https://cloudiny.github.io/assets/og-banner.png" alt="Cloudiny — Native PS5 Static Recompilation Hub" width="100%" />
+    <img src="https://cloudiny.github.io/assets/og-banner.png" alt="Native PS5 Static Recompilation Hub" width="100%" />
   </a>
 </p>
 
