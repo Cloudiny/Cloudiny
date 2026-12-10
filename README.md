@@ -11,6 +11,9 @@
   <a href="https://www.youtube.com/@Cloudiny-recomps">
     <img src="https://img.shields.io/badge/YouTube-@Cloudiny--recomps-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" />
   </a>
+  <a href="https://x.com/Cloudiny7">
+    <img src="https://img.shields.io/badge/X-@Cloudiny7-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Profile" />
+  </a>
   <a href="https://github.com/Cloudiny?tab=repositories">
     <img src="https://img.shields.io/github/followers/Cloudiny?style=for-the-badge&color=f5c542&labelColor=0b162d" alt="GitHub Followers" />
   </a>
