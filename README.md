@@ -24,6 +24,7 @@
 Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports and one-click Desktop Builders (**Linux AppImage & Windows x64**) engineered for real PlayStation 5 hardware (**Mesa RADV Vulkan 1.4**, offline SPIR-V shader caches, native Control Decks, DualSense prompts, and all-in-one **ShadowMountPlus `.ffpkg`** packaging).
 
 > 🌐 **Interactive Catalog (EN / ES) + Live Status:** **[cloudiny.github.io](https://cloudiny.github.io)**
+> 🚀 **Universal Desktop Hub (Windows 10/11 & Linux):** **[PS5RecompHub (`Cloudiny/ps5-recomp-windows`)](https://github.com/Cloudiny/ps5-recomp-windows/releases/latest)** — one shared WSL2 + `ps5-kit` install on Windows (or native 1.1 MB AppImage on Linux) that runs every port's lightweight Linux `.AppImage` automatically!
 
 | Title ID | Game | Target Output | Repository & Builder | PS5 Gameplay |
 | :--- | :--- | :--- | :--- | :--- |
