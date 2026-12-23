@@ -21,12 +21,12 @@
 
 ## Native PlayStation 5 Static Recompilations
 
-Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports and one-click Desktop Builders (**Linux AppImage & Windows x64**) engineered for real PlayStation 5 hardware (**Mesa RADV Vulkan 1.4**, offline SPIR-V shader caches, native Control Decks, DualSense prompts, and all-in-one **ShadowMountPlus `.ffpkg`** packaging).
+Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports powered by the universal **PS5RecompHub** (**Windows 10/11 & Linux**) engineered for real PlayStation 5 hardware (**Mesa RADV Vulkan 1.4**, offline SPIR-V shader caches, native Control Decks, DualSense prompts, and all-in-one **ShadowMountPlus `.ffpkg`** packaging).
 
 > 🌐 **Interactive Catalog (EN / ES) + Live Status:** **[cloudiny.github.io](https://cloudiny.github.io)**
 > 🚀 **Universal Desktop Hub (Windows 10/11 & Linux):** **[PS5RecompHub (`Cloudiny/ps5-recomp-windows`)](https://github.com/Cloudiny/ps5-recomp-windows/releases/latest)** — one shared WSL2 + `ps5-kit` install on Windows (or native 1.1 MB AppImage on Linux) that runs every port's lightweight Linux `.AppImage` automatically!
 
-| Title ID | Game | Target Output | Repository & Builder | PS5 Gameplay |
+| Title ID | Game | Target Output | Repository & Releases | PS5 Gameplay |
 | :--- | :--- | :--- | :--- | :--- |
 | `PPSA89208` | **Xenoblade Chronicles 3: Switch 2 Edition** | `1440p → 4K / 4K Native` · `~50 FPS avg` | [Repo](https://github.com/Cloudiny/xc3n2-ps5-recomp) · [Releases](https://github.com/Cloudiny/xc3n2-ps5-recomp/releases) | [▶ Watch 1h PS5](https://youtu.be/mUnLvQ3nNR0) |
 | `PPSA99206` | **Fire Emblem: Fortune's Weave** | `1440p → 4K / 4K Native` · `55–60 FPS` | [Repo](https://github.com/Cloudiny/fefw-ps5-recomp) · [Releases](https://github.com/Cloudiny/fefw-ps5-recomp/releases) | [▶ Watch 15m PS5](https://youtu.be/cJYg5x87V6c) |
@@ -35,9 +35,9 @@ Open-source **AArch64 → `x86_64-sie-ps5`** static recompilation ports and one-
 | `PPSA99203` | **The Legend of Zelda: Echoes of Wisdom** | `1080p / 1440p / 4K` · `60 FPS` | [Repo](https://github.com/Cloudiny/eow-ps5-recomp) · [Releases](https://github.com/Cloudiny/eow-ps5-recomp/releases) | [▶ Watch 1440p 60](https://www.youtube.com/watch?v=ay6SPlEQ4wQ) |
 | `PPSA99202` | **Hyrule Warriors: Age of Imprisonment** | `1440p / 4K FSR` · `60 FPS` | [Repo](https://github.com/Cloudiny/hwai-ps5-recomp) · [Releases](https://github.com/Cloudiny/hwai-ps5-recomp/releases) | [▶ Watch PS5](https://www.youtube.com/watch?v=C5QcrYLld-0) |
 | `PPSA99201` | **Orbitals** *(UE5 Co-op)* | `1080p / 1440p` · `30 / 60 FG2X` | [Repo](https://github.com/Cloudiny/orb-ps5-recomp) · [Releases](https://github.com/Cloudiny/orb-ps5-recomp/releases) | [▶ Watch 1440p 60](https://www.youtube.com/watch?v=RBgW-O_yPw0) |
-| `PPSA99200` | **Donkey Kong Bananza** | `1080p / 1440p` · `55–60 + FG2X` | [Repo](https://github.com/Cloudiny/dkb-ps5-recomp) · [Releases](https://github.com/Cloudiny/dkb-ps5-recomp/releases) | — |
-| `PPSA99199` | **The Legend of Zelda: Tears of the Kingdom** | `1440p` · `120Hz (FSR 3.1.5)` | [Repo](https://github.com/Cloudiny/totk-ps5-recomp) · [Releases](https://github.com/Cloudiny/totk-ps5-recomp/releases) | — |
+| `PPSA99200` | **Donkey Kong Bananza** | `1440p / 4K FSR3` · `60 FPS Native` | [Repo](https://github.com/Cloudiny/dkb-ps5-recomp) · [Releases](https://github.com/Cloudiny/dkb-ps5-recomp/releases) | — |
+| `PPSA99199` | **The Legend of Zelda: Tears of the Kingdom** | `1440p / 4K Native` · `60 FPS` | [Repo](https://github.com/Cloudiny/totk-ps5-recomp) · [Releases](https://github.com/Cloudiny/totk-ps5-recomp/releases) | — |
 
 ### Legal & Preservation Notice
 
-No copyrighted game binaries (`eboot.bin` built from game code), ROMs, RomFS assets, decryption keys, or proprietary firmware are hosted or distributed in any Cloudiny repository or Builder release. Every project provides open-source tooling so you can compile and package your own legally owned game dump locally.
+No copyrighted game binaries (`eboot.bin` built from game code), ROMs, RomFS assets, decryption keys, or proprietary firmware are hosted or distributed in any Cloudiny repository or PS5RecompHub release. Every project provides open-source tooling so you can compile and package your own legally owned game dump locally.
